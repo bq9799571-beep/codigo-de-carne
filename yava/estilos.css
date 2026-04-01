@@ -1,0 +1,62 @@
+/* ================= estilos.css ================= */
+body {
+  font-family: Arial, sans-serif;
+  background-image:url(fondo.jpg);
+  color: white;
+  margin: 0;
+}
+
+header {
+  background: linear-gradient(45deg, #ff6f5c8d,  rgb(192, 72, 17) ,#ff0000);
+  text-align: center;
+  padding: 15px;
+}
+
+.container {
+  width: 80%;
+  margin: 20px auto;
+  background: #222;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+input {
+  width: 60px;
+}
+
+.total {
+  font-size: 20px;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+/* IMÁGENES */
+.imagenes {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 20px;
+}
+
+.imagenes img {
+  width: 200px;
+  height: 200px;
+  border-radius: 15px;
+  cursor: pointer;
+
+}
+
+.ruleta {
+  animation: girar 3s linear infinite, gravedad 6s infinite;
+}
+@keyframes girar {
+  from { transform: rotate(-30deg); }
+  to { transform: rotate(30deg); }
+}
+
+
